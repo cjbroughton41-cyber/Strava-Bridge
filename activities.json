@@ -1,14 +1,5 @@
 [
   {
-    "id": 19983215422,
-    "type": "Ride",
-    "name": "Evening Ride",
-    "start_date_local": "2026-08-31T19:36:03Z",
-    "moving_time": 2191,
-    "distance": 14058.2,
-    "average_heartrate": 156.4
-  },
-  {
     "id": 19998641688,
     "type": "Run",
     "name": "Evening Run",
@@ -538,5 +529,14 @@
     "moving_time": 7792,
     "distance": 16324.0,
     "average_heartrate": 155.6
+  },
+  {
+    "id": 21195481682,
+    "type": "Run",
+    "name": "Afternoon Run",
+    "start_date_local": "2026-12-01T17:25:19Z",
+    "moving_time": 2691,
+    "distance": 6544.2,
+    "average_heartrate": 158.4
   }
 ]
