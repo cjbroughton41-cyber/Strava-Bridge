@@ -1,14 +1,5 @@
 [
   {
-    "id": 19998641688,
-    "type": "Run",
-    "name": "Evening Run",
-    "start_date_local": "2026-09-01T20:01:23Z",
-    "moving_time": 1800,
-    "distance": 4531.0,
-    "average_heartrate": 183.5
-  },
-  {
     "id": 20020930775,
     "type": "Walk",
     "name": "Morning Walk",
@@ -538,5 +529,14 @@
     "moving_time": 2691,
     "distance": 6544.2,
     "average_heartrate": 158.4
+  },
+  {
+    "id": 21214034362,
+    "type": "Run",
+    "name": "Morning Run",
+    "start_date_local": "2026-12-03T07:08:55Z",
+    "moving_time": 3635,
+    "distance": 7931.0,
+    "average_heartrate": 154.6
   }
 ]
