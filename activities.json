@@ -1,14 +1,5 @@
 [
   {
-    "id": 20024708095,
-    "type": "Ride",
-    "name": "Afternoon Ride",
-    "start_date_local": "2026-09-03T14:39:09Z",
-    "moving_time": 3024,
-    "distance": 17301.0,
-    "average_heartrate": 165.5
-  },
-  {
     "id": 20024975288,
     "type": "Run",
     "name": "Afternoon Run",
@@ -538,5 +529,14 @@
     "moving_time": 8306,
     "distance": 17705.0,
     "average_heartrate": 157.1
+  },
+  {
+    "id": 21267855443,
+    "type": "Workout",
+    "name": "Afternoon Pickleball",
+    "start_date_local": "2026-12-07T17:21:11Z",
+    "moving_time": 2235,
+    "distance": 914.5,
+    "average_heartrate": 111.0
   }
 ]
