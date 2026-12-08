@@ -1,14 +1,5 @@
 [
   {
-    "id": 20024975288,
-    "type": "Run",
-    "name": "Afternoon Run",
-    "start_date_local": "2026-09-03T15:38:03Z",
-    "moving_time": 1356,
-    "distance": 2398.0,
-    "average_heartrate": 158.0
-  },
-  {
     "id": 20073872480,
     "type": "Ride",
     "name": "Week of tri",
@@ -538,5 +529,14 @@
     "moving_time": 2235,
     "distance": 914.5,
     "average_heartrate": 111.0
+  },
+  {
+    "id": 21272441547,
+    "type": "Run",
+    "name": "Morning Run",
+    "start_date_local": "2026-12-08T04:50:48Z",
+    "moving_time": 6132,
+    "distance": 14516.6,
+    "average_heartrate": 153.6
   }
 ]
