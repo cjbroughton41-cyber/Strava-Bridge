@@ -1,14 +1,5 @@
 [
   {
-    "id": 20073872480,
-    "type": "Ride",
-    "name": "Week of tri",
-    "start_date_local": "2026-09-07T09:24:04Z",
-    "moving_time": 1239,
-    "distance": 8229.6,
-    "average_heartrate": 142.3
-  },
-  {
     "id": 20117618445,
     "type": "Walk",
     "name": "Morning Walk",
@@ -538,5 +529,14 @@
     "moving_time": 6132,
     "distance": 14516.6,
     "average_heartrate": 153.6
+  },
+  {
+    "id": 21308232246,
+    "type": "Run",
+    "name": "Morning Run",
+    "start_date_local": "2026-12-11T07:37:55Z",
+    "moving_time": 2190,
+    "distance": 5157.6,
+    "average_heartrate": 157.7
   }
 ]
