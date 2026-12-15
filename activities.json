@@ -1,23 +1,5 @@
 [
   {
-    "id": 20122021486,
-    "type": "Run",
-    "name": "Final Workout",
-    "start_date_local": "2026-09-10T15:53:54Z",
-    "moving_time": 2454,
-    "distance": 5229.7,
-    "average_heartrate": 176.3
-  },
-  {
-    "id": 20144126653,
-    "type": "Run",
-    "name": "Tri the Parks",
-    "start_date_local": "2026-09-12T09:05:03Z",
-    "moving_time": 1696,
-    "distance": 5084.3,
-    "average_heartrate": 152.3
-  },
-  {
     "id": 20185974965,
     "type": "Walk",
     "name": "Morning Walk",
@@ -538,5 +520,23 @@
     "moving_time": 4957,
     "distance": 10212.0,
     "average_heartrate": 154.9
+  },
+  {
+    "id": 21341927424,
+    "type": "Run",
+    "name": "Morning Run",
+    "start_date_local": "2026-12-14T07:34:22Z",
+    "moving_time": 1803,
+    "distance": 4149.6,
+    "average_heartrate": 160.0
+  },
+  {
+    "id": 21346300397,
+    "type": "Walk",
+    "name": "Afternoon Walk",
+    "start_date_local": "2026-12-14T14:06:29Z",
+    "moving_time": 1818,
+    "distance": 2435.0,
+    "average_heartrate": 102.6
   }
 ]
