@@ -1,14 +1,5 @@
 [
   {
-    "id": 20266140616,
-    "type": "Run",
-    "name": "Easy run wk2",
-    "start_date_local": "2026-09-21T07:16:53Z",
-    "moving_time": 1178,
-    "distance": 2759.0,
-    "average_heartrate": 161.4
-  },
-  {
     "id": 20294810763,
     "type": "Ride",
     "name": "First half mini brick",
@@ -538,5 +529,14 @@
     "moving_time": 1672,
     "distance": 2439.0,
     "average_heartrate": 99.7
+  },
+  {
+    "id": 21377774384,
+    "type": "Run",
+    "name": "Morning Run",
+    "start_date_local": "2026-12-17T07:31:47Z",
+    "moving_time": 5409,
+    "distance": 10971.4,
+    "average_heartrate": 154.0
   }
 ]
