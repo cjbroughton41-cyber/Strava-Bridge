@@ -1,14 +1,5 @@
 [
   {
-    "id": 20193171273,
-    "type": "Run",
-    "name": "Evening Run",
-    "start_date_local": "2026-09-15T19:48:12Z",
-    "moving_time": 1198,
-    "distance": 2430.7,
-    "average_heartrate": 151.5
-  },
-  {
     "id": 20266140616,
     "type": "Run",
     "name": "Easy run wk2",
@@ -538,5 +529,14 @@
     "moving_time": 1812,
     "distance": 4263.0,
     "average_heartrate": 158.2
+  },
+  {
+    "id": 21370909297,
+    "type": "Walk",
+    "name": "Afternoon Walk",
+    "start_date_local": "2026-12-16T15:54:10Z",
+    "moving_time": 1672,
+    "distance": 2439.0,
+    "average_heartrate": 99.7
   }
 ]
