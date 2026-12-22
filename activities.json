@@ -1,14 +1,5 @@
 [
   {
-    "id": 20294872952,
-    "type": "Run",
-    "name": "Second half of my mini brick",
-    "start_date_local": "2026-09-23T07:20:16Z",
-    "moving_time": 239,
-    "distance": 534.7,
-    "average_heartrate": 149.0
-  },
-  {
     "id": 20329832269,
     "type": "WeightTraining",
     "name": "Evening Weight Training",
@@ -538,5 +529,14 @@
     "moving_time": 6476,
     "distance": 14978.5,
     "average_heartrate": 157.5
+  },
+  {
+    "id": 21432037702,
+    "type": "Run",
+    "name": "Morning Run",
+    "start_date_local": "2026-12-22T08:31:32Z",
+    "moving_time": 1800,
+    "distance": 0.0,
+    "average_heartrate": null
   }
 ]
