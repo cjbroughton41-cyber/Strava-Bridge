@@ -1,14 +1,5 @@
 [
   {
-    "id": 20329832269,
-    "type": "WeightTraining",
-    "name": "Evening Weight Training",
-    "start_date_local": "2026-09-25T19:07:50Z",
-    "moving_time": 849,
-    "distance": 0.0,
-    "average_heartrate": 96.0
-  },
-  {
     "id": 20330065103,
     "type": "Run",
     "name": "Evening Run",
@@ -537,6 +528,15 @@
     "start_date_local": "2026-12-22T08:31:32Z",
     "moving_time": 1800,
     "distance": 0.0,
+    "average_heartrate": null
+  },
+  {
+    "id": 21457522684,
+    "type": "Run",
+    "name": "Treadmill recovery",
+    "start_date_local": "2026-12-24T12:27:16Z",
+    "moving_time": 160,
+    "distance": 613.5,
     "average_heartrate": null
   }
 ]
