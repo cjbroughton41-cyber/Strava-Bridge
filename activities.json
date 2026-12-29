@@ -1,14 +1,5 @@
 [
   {
-    "id": 20367206148,
-    "type": "Ride",
-    "name": "Lunch Ride",
-    "start_date_local": "2026-09-28T12:57:15Z",
-    "moving_time": 1921,
-    "distance": 0.0,
-    "average_heartrate": 124.7
-  },
-  {
     "id": 20386545998,
     "type": "WeightTraining",
     "name": "Evening Weight Training",
@@ -538,5 +529,14 @@
     "moving_time": 8707,
     "distance": 19734.4,
     "average_heartrate": 157.0
+  },
+  {
+    "id": 21509453004,
+    "type": "Run",
+    "name": "Morning Run",
+    "start_date_local": "2026-12-29T08:05:19Z",
+    "moving_time": 1657,
+    "distance": 4140.0,
+    "average_heartrate": 155.5
   }
 ]
