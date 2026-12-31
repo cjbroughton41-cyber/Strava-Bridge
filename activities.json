@@ -1,14 +1,5 @@
 [
   {
-    "id": 20386545998,
-    "type": "WeightTraining",
-    "name": "Evening Weight Training",
-    "start_date_local": "2026-09-29T19:57:19Z",
-    "moving_time": 1332,
-    "distance": 0.0,
-    "average_heartrate": 103.9
-  },
-  {
     "id": 20413963120,
     "type": "Ride",
     "name": "Evening Ride",
@@ -538,5 +529,14 @@
     "moving_time": 1657,
     "distance": 4140.0,
     "average_heartrate": 155.5
+  },
+  {
+    "id": 21538418091,
+    "type": "Run",
+    "name": "Afternoon Run",
+    "start_date_local": "2026-12-31T14:01:21Z",
+    "moving_time": 2406,
+    "distance": 4495.4,
+    "average_heartrate": 151.8
   }
 ]
